@@ -277,7 +277,7 @@
                 OFFER ENDS IN
             </p>
             <div id="countdown-timer" class="text-5xl sm:text-6xl font-extrabold tracking-wider green-glow-text font-mono">
-                08:49
+                00:30
             </div>
         </div>
 
@@ -443,7 +443,7 @@
            ========================================================= */
         function startCountdown() {
             const timerEl = document.getElementById('countdown-timer');
-            let totalSeconds = 8 * 60 + 49; // 08:49
+            let totalSeconds = 30; // 00:30
 
             function updateDisplay() {
                 const minutes = Math.floor(totalSeconds / 60);
@@ -455,7 +455,7 @@
                 if (totalSeconds > 0) {
                     totalSeconds--;
                 } else {
-                    totalSeconds = 8 * 60 + 49; // Auto reset for demo
+                    totalSeconds = 30; // Auto reset every 30 seconds
                 }
                 updateDisplay();
             }, 1000);
